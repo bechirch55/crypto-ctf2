@@ -1,0 +1,3 @@
+We intercepted the following file during a compromised ""backup"" process.
+The author claims it is secure enough.
+flag format : SECURINETSEPS{...}
